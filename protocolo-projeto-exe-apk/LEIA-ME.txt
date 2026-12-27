@@ -1,0 +1,15 @@
+EXTENSAO (Chrome, Brave, Edge)
+1. Descompacte protocolo-extensao.zip numa pasta que nao sera apagada.
+2. Abra chrome://extensions, ative o Modo do desenvolvedor.
+3. Clique em Carregar sem compactacao e escolha a pasta.
+4. Clique no icone da extensao para abrir o app.
+
+EXE E APK
+1. Crie um repositorio no GitHub e envie o conteudo do projeto, incluindo a pasta .github.
+   (Se ela nao subir: Add file > Create new file, nome .github/workflows/build.yml, e cole o conteudo.)
+2. Abra a aba Actions e espere "Gerar EXE e APK" terminar.
+3. Baixe instalador-windows e apk-android em Artifacts.
+O APK e de teste (debug) e o EXE nao e assinado: Android e Windows mostram um aviso ao instalar.
+
+SEUS DADOS
+Cada versao guarda os dados separadamente, sem sincronizar. Na versao atual, copie o texto da aba Backup e restaure na nova.
