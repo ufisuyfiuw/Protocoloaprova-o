@@ -1,0 +1,28 @@
+{
+ "name": "protocolo-da-aprovacao",
+ "version": "1.0.0",
+ "description": "Protocolo da Aprova\u00e7\u00e3o",
+ "author": "Protocolo",
+ "main": "main.js",
+ "dependencies": {
+  "@capacitor/core": "6.2.0"
+ },
+ "devDependencies": {
+  "@capacitor/android": "6.2.0",
+  "@capacitor/cli": "6.2.0",
+  "electron": "33.2.0",
+  "electron-builder": "25.1.8"
+ },
+ "build": {
+  "appId": "br.protocolo.aprovacao",
+  "productName": "Protocolo da Aprovacao",
+  "files": [
+   "main.js",
+   "app/**"
+  ],
+  "win": {
+   "target": "nsis",
+   "icon": "app/icon.png"
+  }
+ }
+}
